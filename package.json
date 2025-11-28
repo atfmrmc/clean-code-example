@@ -1,0 +1,11 @@
+{
+  "name": "eval-vs-clean-code",
+  "version": "1.0.0",
+  "type": "module",
+"scripts": {
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "vitest": "^4.0.14"
+  }
+}
